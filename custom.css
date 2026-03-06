@@ -1,0 +1,133 @@
+.body{
+    color: #2980b9;
+    background-color: #2980b9;
+    padding: 0;
+    margin: 0;
+}
+.container marquee {
+    background-color: blue;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    height: 30%;
+    display: block;
+}
+.social-media a{
+    align-items: end;
+    color: black;
+}
+.container a{
+    background-color: #fff;
+}
+.container a:hover {
+    background: navy;
+    color: #fff;
+    transition: 0.5s;
+}
+section.slider img{
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    object-position: center center;
+    display: flex;
+}
+.container-body p{
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    font-size: 6;
+}
+.search-container{
+    align-items: end;
+    text-align: end;
+    padding: 0;
+    margin: 10px;
+}
+.header-social-media .fa-brands {
+    text-align: end;
+    align-items: end;
+}
+.image-container {
+    gap: 5px;
+}
+  .image-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+.image-container img{
+    max-width: 30%;
+    height: auto;
+    border: 2px solid #ddd;
+    padding: 5px;
+    transition: all 0.4s ease;
+}
+.image-container img:hover {
+    border-color: #4CAF50;
+    background: violet;
+    color: #ddd;
+    transition: 0.5s;
+     transform: scale(1.04);
+}
+.head-container h1 {
+    background-color: #058287;
+    color: black;
+}
+.head-container h1:hover {
+    background: #4CAF50;
+    color: #ddd;
+    transition: 0.5s;
+    transform: scale(1.01);
+}
+.footer-container p{
+    background-color: aqua;
+    color: #000;
+    text-align: center;
+    height: auto;
+    padding: 10px;
+}
+.information-container input {
+    align-items: center;
+    color: #ddd;
+}
+.container-btn button {
+    padding: 10px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+.container-btn button:hover {
+    background-color: #2980b9;
+    box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+    transform: scale(1.05);
+}
+.error-message {
+    color: rgb(4, 0, 255);
+    text-align: center;
+}
+.input-group label {
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+.password-container a {
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+.input-group-2, .input-group-1 {
+    text-align: center;
+    padding: 0;
+    margin: 5px;
+    font-size: 18px;
+    color: #042c47;
+}
+.input-group-1:hover {
+    box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+    transition: 0.5s;
+    transform: scale(1.04);
+}
